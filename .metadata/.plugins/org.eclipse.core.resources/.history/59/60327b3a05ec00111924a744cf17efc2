@@ -1,0 +1,72 @@
+package classes;
+import interfaces.Item;
+
+import java.util.Scanner;
+
+public class RoupaPMG implements Item{
+	
+	private String descricao;
+	private int quantidadeP;
+	private int quantidadeM;
+	private int quantidadeG;
+	private int estoqueMinimo;
+	private int estoqueMaximo;
+	
+	public RoupaPMG(String descricao, int quantidadeP, int quantidadeM, int quantidadeG, int estoqueMinimo, int estoqueMaximo) {
+        this.descricao = descricao;
+        this.quantidadeP = quantidadeP;
+        this.quantidadeM = quantidadeM;
+        this.quantidadeG = quantidadeG;
+        this.estoqueMinimo = estoqueMinimo;
+        this.estoqueMaximo = estoqueMaximo;
+    }
+	
+	public void venda() {
+		Scanner sc = new Scanner(System.in);
+		String tamanho;
+		
+		try {
+			
+			System.out.print("Digite o tamanho desejado para " + descricao + " (P, M ou G): ");
+			tamanho = sc.next().trim().toUpperCase();
+			
+			switch(tamanho) {
+			
+			case "P":
+				if (quantidadeP > 0) {
+					quantidadeP --;
+				} else {
+					 System.out.println("Estoque P esgotado!");
+				}
+				break;
+				
+			case "M":
+				if (quantidadeM > 0) {
+					quantidadeM --;
+				} else {
+					 System.out.println("Estoque M esgotado!");
+				}
+				break;
+				
+			case "G":
+				if (quantidadeG > 0) {
+					quantidadeG --;
+				} else {
+					 System.out.println("Estoque G esgotado!");
+				}
+				break;
+			default:
+                throw new IllegalArgumentException("Tamanho inválido! Digite apenas P, M ou G.");
+			}
+		} catch (IllegalArgumentException e) {
+			 System.out.println("Erro: " + e.getMessage());
+		}
+		
+		
+	
+		
+		
+		
+	}
+	
+}

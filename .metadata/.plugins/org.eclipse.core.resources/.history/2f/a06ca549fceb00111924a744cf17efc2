@@ -1,0 +1,15 @@
+package classes;
+import java.util.Scanner;
+
+public class Acessorio extends Peca {
+	
+	public Acessorio(String descricao, int quantidade, int estoqueMinimo, int estoqueMaximo) {
+		super(descricao,quantidade,estoqueMinimo,estoqueMaximo);
+		
+		@Override
+		public void venda() {
+			Scanner sc = new Scanner(System.in);
+		}
+	}
+	
+}

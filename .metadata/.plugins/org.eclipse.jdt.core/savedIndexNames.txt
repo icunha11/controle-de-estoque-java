@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\Italo Cunha\OneDrive\Área de Trabalho\controle_estoque\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+4213739366.index
+2930659242.index

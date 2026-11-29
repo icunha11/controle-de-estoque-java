@@ -1,0 +1,21 @@
+package classes;
+
+public class RoupaPMG {
+	
+	private String descricao;
+	private int quantidadeP;
+	private int quantidadeM;
+	private int quantidadeG;
+	private int estoqueMinimo;
+	private int estoqueMaximo;
+	
+	public RoupaPMG(String descricao, int quantidadeP, int quantidadeM, int quantidadeG, int estoqueMinimo, int estoqueMaximo) {
+        this.descricao = descricao;
+        this.quantidadeP = quantidadeP;
+        this.quantidadeM = quantidadeM;
+        this.quantidadeG = quantidadeG;
+        this.estoqueMinimo = estoqueMinimo;
+        this.estoqueMaximo = estoqueMaximo;
+    }
+	
+}
